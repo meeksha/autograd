@@ -23,6 +23,6 @@ Because this project has zero external dependencies, no `pip install` or virtual
 Clone the repository and run the training script directly:
 
 ```bash
-git clone [https://github.com/yourusername/micro-autograd.git](https://github.com/yourusername/micro-autograd.git)
-cd micro-autograd
+git clone [https://github.com/yourusername/micro-autograd.git](https://github.com/meeksha/autograd.git)
+cd autograd
 python train_xor.py
